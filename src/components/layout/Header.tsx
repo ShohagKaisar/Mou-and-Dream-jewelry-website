@@ -120,7 +120,7 @@ function MobileNavItem({
 }
 
 // ---- Main Header Component ----
-export function Header() {
+export default function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const mounted = useSyncExternalStore(

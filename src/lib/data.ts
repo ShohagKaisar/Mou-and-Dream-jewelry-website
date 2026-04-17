@@ -1104,13 +1104,4 @@ export const translations: Record<string, Record<string, string>> = {
   },
 };
 
-// ============================================
-// REVIEWS
-// ============================================
-export const sampleReviews = [
-  { id: 'rev-1', userId: 'u1', userName: 'Ayesha Khan', rating: 5, comment: 'Absolutely love this product! My skin has never looked better. The serum absorbs quickly and the results are visible within a week. Highly recommend to anyone looking for a good vitamin C serum.', date: '2026-03-20', helpful: 24 },
-  { id: 'rev-2', userId: 'u2', userName: 'Sadia Rahman', rating: 4, comment: 'Great quality serum. The packaging is lovely and the product works well. Took off one star because the dropper could be better designed.', date: '2026-03-15', helpful: 12 },
-  { id: 'rev-3', userId: 'u3', userName: 'Nusrat Jahan', rating: 5, comment: 'Been using this for a month now and the difference is amazing! My dark spots have faded significantly and my skin feels so much smoother. Worth every penny!', date: '2026-02-28', helpful: 31 },
-  { id: 'rev-4', userId: 'u4', userName: 'Taslima Akter', rating: 4, comment: 'Good product overall. Does what it claims. I have sensitive skin and this did not cause any irritation. Would buy again.', date: '2026-02-20', helpful: 8 },
-  { id: 'rev-5', userId: 'u5', userName: 'Mithila Das', rating: 5, comment: 'This is my third bottle! I keep coming back because it genuinely works. The best vitamin C serum I have used in Bangladesh.', date: '2026-01-15', helpful: 19 },
-];
+

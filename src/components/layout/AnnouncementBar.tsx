@@ -5,7 +5,7 @@ import { cn } from '@/lib/utils';
 const announcementText =
   'Free shipping on orders over ৳1500  •  Cash on Delivery Available  •  Trusted by 10,000+ customers  •  Quality Guaranteed  •  Easy Returns';
 
-export function AnnouncementBar() {
+export default function AnnouncementBar() {
   return (
     <div className="relative w-full overflow-hidden bg-[#2D4168] py-2">
       {/* Gradient fade edges */}

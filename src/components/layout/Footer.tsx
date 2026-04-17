@@ -113,7 +113,7 @@ function FooterColumn({
 }
 
 // ---- Main Footer Component ----
-export function Footer() {
+export default function Footer() {
   const { language } = useLanguageStore();
 
   return (
